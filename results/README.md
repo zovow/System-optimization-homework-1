@@ -26,8 +26,11 @@
 
 ## build.json
 
+下载后请用 `docker.sha256` 校验镜像文件。`docker.image` 是本次加载后 `docker image inspect` 返回的 ID，`archive_config_digest` 是归档内配置文件的摘要。
+
 <details>
-<summary>构建记录与镜像校验（docker 对应本次提交，original_docker 对应最初验证使用的镜像）</summary>
+<summary>构建记录与镜像校验（docker 对应本次提交，original_docker 对应最初验证使用的镜像）
+</summary>
 
 ```json
 {
@@ -114,11 +117,13 @@
   },
   "docker": {
     "platform": "linux/amd64",
-    "image": "sha256:16d4ae9665b3a4efce37172be0943400abefa344c27a1f5ad0766bc845078ab5",
+    "image": "sha256:a8209c193460173753e25bbfa867760359ae4daeef1e4d4dc731aad37d95dd3d",
     "tag": "bolt-cold-align:20261130-submit",
     "file": "bolt-cold-align_20261130.docker.tar.xz",
     "sha256": "e74a060fd64632bb2a0392cd858c6762b8e4d3340b6a5fb04309614b1b429559",
-    "verified_by": "docker load and default run. inputs, correctness, guards and layout identical to original native records."
+    "verified_by": "docker load and default run. inputs, correctness, guards and layout identical to original native records.",
+    "archive_config_digest": "sha256:16d4ae9665b3a4efce37172be0943400abefa344c27a1f5ad0766bc845078ab5",
+    "layer_diff_id": "sha256:cae1b1bb90bcd7501776f158a0d6af4d18b160d13fb3a567311c5d9c5600f95b"
   }
 }
 ```
