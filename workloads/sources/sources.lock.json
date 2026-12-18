@@ -1,0 +1,21 @@
+{
+  "download_date": "2026-11-19",
+  "sources": [
+    {
+      "filename": "sqlite-amalgamation-3540100.zip",
+      "url": "https://sqlite.org/2026/sqlite-amalgamation-3540100.zip",
+      "bytes": 2990966,
+      "sha256": "0a9c8e34352dad46006aa82836d5383bff9dc6bc9ce5a60553c05aa30e6ad1f9",
+      "sha3_256": "92281c86e2957f9b9305890f9ac04204caa7b677cc868dc326d942689df28e30",
+      "publisher_sha3_verified": true
+    },
+    {
+      "filename": "bzip2-1.0.8.tar.gz",
+      "url": "https://sourceware.org/pub/bzip2/bzip2-1.0.8.tar.gz",
+      "bytes": 810029,
+      "sha256": "ab5a03176ee106d3f0fa90e381da478ddae405918153cca248e682cd0c4a2269",
+      "sha3_256": "34400e535a9018e93fc04f509811df340e8f9b48b06467b9c025400ac0a4898d",
+      "publisher_sha3_verified": false
+    }
+  ]
+}
