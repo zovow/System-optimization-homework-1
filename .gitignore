@@ -1,0 +1,9 @@
+/build/
+/artifacts/
+/check.*/
+/native.*/
+/workloads/prebuilt/
+/workloads/sources/*
+!/workloads/sources/sources.lock.json
+__pycache__/
+.DS_Store
